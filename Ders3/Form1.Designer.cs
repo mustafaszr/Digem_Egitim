@@ -32,14 +32,14 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DigemBank));
             label1 = new Label();
             label2 = new Label();
-            label3 = new Label();
+            lblBakiye = new Label();
             btnParaCek = new Button();
             btnParaYatir = new Button();
             ımageList1 = new ImageList(components);
             panel1 = new Panel();
             panel2 = new Panel();
             btnCikis = new Button();
-            textBox1 = new TextBox();
+            txtTutar = new TextBox();
             panel3 = new Panel();
             label4 = new Label();
             panel1.SuspendLayout();
@@ -60,20 +60,20 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 24F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label2.Location = new Point(49, 27);
+            label2.Location = new Point(98, 33);
             label2.Name = "label2";
             label2.Size = new Size(332, 86);
             label2.TabIndex = 2;
             label2.Text = "Bakiyeniz: ";
             // 
-            // label3
+            // lblBakiye
             // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 24F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label3.Location = new Point(367, 38);
-            label3.Name = "label3";
-            label3.Size = new Size(0, 86);
-            label3.TabIndex = 3;
+            lblBakiye.AutoSize = true;
+            lblBakiye.Font = new Font("Segoe UI", 24F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblBakiye.Location = new Point(455, 33);
+            lblBakiye.Name = "lblBakiye";
+            lblBakiye.Size = new Size(0, 86);
+            lblBakiye.TabIndex = 3;
             // 
             // btnParaCek
             // 
@@ -84,6 +84,7 @@
             btnParaCek.TabIndex = 4;
             btnParaCek.Text = "Para Çek";
             btnParaCek.UseVisualStyleBackColor = true;
+            btnParaCek.Click += btnParaCek_Click;
             // 
             // btnParaYatir
             // 
@@ -94,6 +95,7 @@
             btnParaYatir.TabIndex = 5;
             btnParaYatir.Text = "Para Yatır";
             btnParaYatir.UseVisualStyleBackColor = true;
+            btnParaYatir.Click += btnParaYatir_Click;
             // 
             // ımageList1
             // 
@@ -106,7 +108,7 @@
             panel1.BackColor = Color.MintCream;
             panel1.Controls.Add(panel2);
             panel1.Controls.Add(label2);
-            panel1.Controls.Add(label3);
+            panel1.Controls.Add(lblBakiye);
             panel1.Location = new Point(12, 239);
             panel1.Name = "panel1";
             panel1.Size = new Size(1553, 158);
@@ -130,20 +132,21 @@
             btnCikis.TabIndex = 6;
             btnCikis.Text = "Çıkış Yap";
             btnCikis.UseVisualStyleBackColor = false;
+            btnCikis.Click += btnCikis_Click;
             // 
-            // textBox1
+            // txtTutar
             // 
-            textBox1.Font = new Font("Segoe UI", 36F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox1.Location = new Point(455, 39);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(1079, 135);
-            textBox1.TabIndex = 7;
+            txtTutar.Font = new Font("Segoe UI", 36F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            txtTutar.Location = new Point(455, 39);
+            txtTutar.Name = "txtTutar";
+            txtTutar.Size = new Size(1079, 135);
+            txtTutar.TabIndex = 7;
             // 
             // panel3
             // 
             panel3.BackColor = SystemColors.GradientActiveCaption;
             panel3.Controls.Add(label4);
-            panel3.Controls.Add(textBox1);
+            panel3.Controls.Add(txtTutar);
             panel3.Location = new Point(12, 416);
             panel3.Name = "panel3";
             panel3.Size = new Size(1553, 200);
@@ -164,7 +167,7 @@
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.Info;
-            ClientSize = new Size(1577, 1075);
+            ClientSize = new Size(1609, 1075);
             Controls.Add(panel3);
             Controls.Add(btnCikis);
             Controls.Add(panel1);
@@ -186,14 +189,14 @@
         #endregion
         private Label label1;
         private Label label2;
-        private Label label3;
+        private Label lblBakiye;
         private Button btnParaCek;
         private Button btnParaYatir;
         private ImageList ımageList1;
         private Panel panel1;
         private Button btnCikis;
         private Panel panel2;
-        private TextBox textBox1;
+        private TextBox txtTutar;
         private Panel panel3;
         private Label label4;
     }
