@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="Ders1/Ders1.csproj" />
   <Project Path="Ders2/Ders2.csproj" Id="ddd43709-d191-40f4-9645-2e6a19a4130e" />
+  <Project Path="Ders3/Ders3.csproj" Id="d444658f-1bd8-45bd-9b54-064a0c0d3492" />
 </Solution>
